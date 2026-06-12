@@ -1,0 +1,1 @@
+console.log("Core Interface Lab CLI - Bootstrapping...");

@@ -1,0 +1,20 @@
+{
+  "name": "core-ui-cli",
+  "version": "0.1.0",
+  "description": "CLI comercial para inyección de componentes modulares de Core Interface Lab",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev": "tsup src/main.ts --watch --format esm --clean",
+    "build": "tsup src/main.ts --format esm --minify --clean",
+    "start": "node dist/main.js"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.3",
+    "zod": "^4.4.3"
+  }
+}
