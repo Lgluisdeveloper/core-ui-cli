@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    /* Rendimiento y Destino */
+    "target": "ES2022",                          /* Soporte para características modernas de Node.js */
+    "module": "NodeNext",                        /* Necesario para el soporte correcto de ESM en Node moderno */
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2022"],                           /* Solo APIs de JavaScript estándar (sin DOM, ya que es CLI) */
+
+    /* Rigurosidad y Calidad de Código */
+    "strict": true,                              /* Activa todas las comprobaciones estrictas de tipo */
+    "noImplicitAny": true,                       /* Error si un tipo cae implícitamente en 'any' */
+    "strictNullChecks": true,                    /* Gestión segura de null y undefined */
+    "noUnusedLocals": true,                      /* Reporta variables locales que no se usen */
+    "noUnusedParameters": true,                  /* Reporta parámetros de funciones que no se usen */
+    "noImplicitReturns": true,                   /* Asegura que todas las rutas de código en una función devuelvan un valor */
+    "fallthroughCasesInSwitch": true,             /* Reporta fallsthrough en bloques switch */
+
+    /* Interoperabilidad y Emisión */
+    "esModuleInterop": true,                     /* Emite código adicional para cooperar con módulos CommonJS */
+    "skipLibCheck": true,                        /* Salta la comprobación de tipos de archivos de declaración (*.d.ts) para ahorrar tiempo */
+    "forceConsistentCasingInFileNames": true,    /* Asegura que el capitalizado de los archivos sea respetado */
+    
+    /* Configuración para TSUP */
+    "noEmit": true,                              /* Dejamos que tsup se encargue de compilar y emitir los archivos, TS solo comprueba tipos */
+    "declaration": true                          /* Permite que tsup genere los archivos de definición de tipos (.d.ts) */
+  },
+  "include": ["src/**/*"],                       /* Incluye todo tu código fuente */
+  "exclude": ["node_modules", "dist"]            /* Excluye dependencias y la carpeta de salida */
+}
